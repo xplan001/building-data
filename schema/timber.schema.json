@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "timber.schema.json",
+  "title": "木结构数据 schema",
+  "description": "适用于 timber/ 目录下数据文件（木材强度设计值、弹性模量等，按强度等级与树种分组索引）。依据 GB 50005-2017 木结构设计标准。",
+  "type": "object",
+  "required": ["meta", "data"],
+  "properties": {
+    "meta": {
+      "$ref": "common.schema.json#/definitions/meta"
+    },
+    "data": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["grade", "status"],
+        "properties": {
+          "grade": {
+            "type": "string",
+            "description": "木材强度等级，如 TC17 / TC15 / TC13 / TC11"
+          },
+          "species_group": {
+            "type": "string",
+            "description": "树种分组说明，如 A组(针叶材) / B组(阔叶材)"
+          },
+          "fm": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "抗弯强度设计值 fm (MPa)"
+          },
+          "fc": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "顺纹抗压及承压强度设计值 fc (MPa)"
+          },
+          "ft": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "顺纹抗拉强度设计值 ft (MPa)"
+          },
+          "fv": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10,
+            "description": "顺纹抗剪强度设计值 fv (MPa)"
+          },
+          "fc90": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 20,
+            "description": "横纹承压强度设计值 fc,90 (MPa)"
+          },
+          "E": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 30000,
+            "description": "弹性模量 E (MPa)"
+          },
+          "density": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "木材气干密度 (kg/m³)"
+          },
+          "status": {
+            "$ref": "common.schema.json#/definitions/status"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "concrete.schema.json",
+  "title": "混凝土数据 schema",
+  "description": "适用于 concrete/ 目录下所有数据文件（抗压强度、弹性模量等）",
+  "type": "object",
+  "required": ["meta", "data"],
+  "properties": {
+    "meta": {
+      "$ref": "common.schema.json#/definitions/meta"
+    },
+    "data": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["grade", "status"],
+        "properties": {
+          "grade": {
+            "type": "string",
+            "pattern": "^C\\d+$",
+            "description": "混凝土强度等级，如 C30"
+          },
+          "fck": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "轴心抗压强度标准值 (MPa)"
+          },
+          "fc": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "轴心抗压强度设计值 (MPa)"
+          },
+          "ftk": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10,
+            "description": "轴心抗拉强度标准值 (MPa)"
+          },
+          "ft": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10,
+            "description": "轴心抗拉强度设计值 (MPa)"
+          },
+          "Ec": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10,
+            "description": "弹性模量 (×10⁴ N/mm²)"
+          },
+          "status": {
+            "$ref": "common.schema.json#/definitions/status"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "category": "geography.province-summary",
+    "standard": "综合（GB 50009 + GB 50011 + GB 18306）",
+    "standard_section": "—",
+    "table_reference": "—",
+    "page": null,
+    "unit": "综合（kN/m² / 度）",
+    "recurrence_period": "50年",
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "由 build-geography.js 自动生成。按省汇总城市数、抗震设防烈度范围、基本风压 w0 范围与基本雪压 s0 范围。原始数据仍存放在 loads/ 与 seismic/ 目录，本文件仅做汇总索引。"
+  },
+  "data": [
+    {
+      "province": "北京市",
+      "city_count": 1,
+      "intensity_range": "8度",
+      "wind_w0_range": "0.45",
+      "snow_s0_range": "0.4",
+      "cities": [
+        "北京"
+      ]
+    },
+    {
+      "province": "重庆市",
+      "city_count": 1,
+      "intensity_range": "6度",
+      "wind_w0_range": "0.25",
+      "snow_s0_range": "0",
+      "cities": [
+        "重庆"
+      ]
+    },
+    {
+      "province": "甘肃省",
+      "city_count": 1,
+      "intensity_range": "8度",
+      "wind_w0_range": "0.3",
+      "snow_s0_range": "0.15",
+      "cities": [
+        "兰州"
+      ]
+    },
+    {
+      "province": "广东省",
+      "city_count": 1,
+      "intensity_range": "7度",
+      "wind_w0_range": "0.5",
+      "snow_s0_range": "0",
+      "cities": [
+        "广州"
+      ]
+    },
+    {
+      "province": "贵州省",
+      "city_count": 1,
+      "intensity_range": "6度",
+      "wind_w0_range": "0.3",
+      "snow_s0_range": "0.2",
+      "cities": [
+        "贵阳"
+      ]
+    },
+    {
+      "province": "河北省",
+      "city_count": 1,
+      "intensity_range": "7度",
+      "wind_w0_range": "0.35",
+      "snow_s0_range": "0.3",
+      "cities": [
+        "石家庄"
+      ]
+    },
+    {
+      "province": "黑龙江省",
+      "city_count": 1,
+      "intensity_range": "6度",
+      "wind_w0_range": "0.55",
+      "snow_s0_range": "0.7",
+      "cities": [
+        "哈尔滨"
+      ]
+    },
+    {
+      "province": "湖北省",
+      "city_count": 1,
+      "intensity_range": "6度",
+      "wind_w0_range": "0.35",
+      "snow_s0_range": "0.5",
+      "cities": [
+        "武汉"
+      ]
+    },
+    {
+      "province": "湖南省",
+      "city_count": 1,
+      "intensity_range": "6度",
+      "wind_w0_range": "0.35",
+      "snow_s0_range": "0.45",
+      "cities": [
+        "长沙"
+      ]
+    },
+    {
+      "province": "江苏省",
+      "city_count": 1,
+      "intensity_range": "7度",
+      "wind_w0_range": "0.4",
+      "snow_s0_range": "0.65",
+      "cities": [
+        "南京"
+      ]
+    },
+    {
+      "province": "辽宁省",
+      "city_count": 1,
+      "intensity_range": "7度",
+      "wind_w0_range": "0.55",
+      "snow_s0_range": "0.5",
+      "cities": [
+        "沈阳"
+      ]
+    },
+    {
+      "province": "山西省",
+      "city_count": 1,
+      "intensity_range": "8度",
+      "wind_w0_range": "0.4",
+      "snow_s0_range": "0.35",
+      "cities": [
+        "太原"
+      ]
+    },
+    {
+      "province": "陕西省",
+      "city_count": 1,
+      "intensity_range": "8度",
+      "wind_w0_range": "0.35",
+      "snow_s0_range": "0.25",
+      "cities": [
+        "西安"
+      ]
+    },
+    {
+      "province": "上海市",
+      "city_count": 1,
+      "intensity_range": "7度",
+      "wind_w0_range": "0.55",
+      "snow_s0_range": "0.2",
+      "cities": [
+        "上海"
+      ]
+    },
+    {
+      "province": "四川省",
+      "city_count": 1,
+      "intensity_range": "7度",
+      "wind_w0_range": "0.3",
+      "snow_s0_range": "0.1",
+      "cities": [
+        "成都"
+      ]
+    },
+    {
+      "province": "天津市",
+      "city_count": 1,
+      "intensity_range": "7度",
+      "wind_w0_range": "0.5",
+      "snow_s0_range": "0.4",
+      "cities": [
+        "天津"
+      ]
+    },
+    {
+      "province": "西藏自治区",
+      "city_count": 1,
+      "intensity_range": "8度",
+      "wind_w0_range": "0.3",
+      "snow_s0_range": "0.15",
+      "cities": [
+        "拉萨"
+      ]
+    },
+    {
+      "province": "新疆维吾尔自治区",
+      "city_count": 1,
+      "intensity_range": "8度",
+      "wind_w0_range": "0.6",
+      "snow_s0_range": "0.9",
+      "cities": [
+        "乌鲁木齐"
+      ]
+    },
+    {
+      "province": "云南省",
+      "city_count": 1,
+      "intensity_range": "8度",
+      "wind_w0_range": "0.3",
+      "snow_s0_range": "0.3",
+      "cities": [
+        "昆明"
+      ]
+    },
+    {
+      "province": "浙江省",
+      "city_count": 1,
+      "intensity_range": "6度",
+      "wind_w0_range": "0.45",
+      "snow_s0_range": "0.45",
+      "cities": [
+        "杭州"
+      ]
+    }
+  ]
+}

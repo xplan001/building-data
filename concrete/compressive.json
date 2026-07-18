@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "category": "concrete.compressive-strength",
+    "standard": "GB/T 50010-2010",
+    "standard_section": "4.1.3-4.1.4",
+    "table_reference": "表4.1.3-1/表4.1.3-2/表4.1.4-1/表4.1.4-2",
+    "page": "P.155-156",
+    "unit": "MPa",
+    "recurrence_period": null,
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "轴心抗压强度标准值 fck 见表4.1.3-1，轴心抗拉强度标准值 ftk 见表4.1.3-2，设计值 fc/ft 见表4.1.4。仅供工程设计参考。"
+  },
+  "data": [
+    { "grade": "C15", "fck": 10.0, "fc": 7.2,  "ftk": 1.27, "ft": 0.91, "status": "reviewed" },
+    { "grade": "C20", "fck": 13.4, "fc": 9.6,  "ftk": 1.54, "ft": 1.10, "status": "reviewed" },
+    { "grade": "C25", "fck": 16.7, "fc": 11.9, "ftk": 1.78, "ft": 1.27, "status": "reviewed" },
+    { "grade": "C30", "fck": 20.1, "fc": 14.3, "ftk": 2.01, "ft": 1.43, "status": "reviewed" },
+    { "grade": "C35", "fck": 23.4, "fc": 16.7, "ftk": 2.20, "ft": 1.57, "status": "reviewed" },
+    { "grade": "C40", "fck": 26.8, "fc": 19.1, "ftk": 2.39, "ft": 1.71, "status": "reviewed" },
+    { "grade": "C45", "fck": 29.6, "fc": 21.1, "ftk": 2.51, "ft": 1.80, "status": "reviewed" },
+    { "grade": "C50", "fck": 32.4, "fc": 23.1, "ftk": 2.64, "ft": 1.89, "status": "reviewed" },
+    { "grade": "C55", "fck": 35.5, "fc": 25.3, "ftk": 2.74, "ft": 1.96, "status": "reviewed" },
+    { "grade": "C60", "fck": 38.5, "fc": 27.5, "ftk": 2.85, "ft": 2.04, "status": "reviewed" },
+    { "grade": "C65", "fck": 41.5, "fc": 29.7, "ftk": 2.93, "ft": 2.09, "status": "reviewed" },
+    { "grade": "C70", "fck": 44.5, "fc": 31.8, "ftk": 2.99, "ft": 2.14, "status": "reviewed" },
+    { "grade": "C75", "fck": 47.4, "fc": 33.8, "ftk": 3.05, "ft": 2.18, "status": "reviewed" },
+    { "grade": "C80", "fck": 50.2, "fc": 35.9, "ftk": 3.11, "ft": 2.22, "status": "reviewed" }
+  ]
+}

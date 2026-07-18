@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "category": "steel.physical",
+    "standard": "GB 50017-2017",
+    "standard_section": "3.4.3",
+    "table_reference": "表3.4.3",
+    "page": null,
+    "unit": "—",
+    "recurrence_period": null,
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "钢材和钢铸件的物理性能指标。弹性模量、剪切模量、线膨胀系数、质量密度。数据来源于 GB 50017-2017 表3.4.3，仅供工程设计参考。"
+  },
+  "data": [
+    {
+      "designation": "弹性模量",
+      "type": "physical",
+      "property": "弹性模量",
+      "symbol": "E",
+      "value": 206000,
+      "status": "draft"
+    },
+    {
+      "designation": "剪切模量",
+      "type": "physical",
+      "property": "剪切模量",
+      "symbol": "G",
+      "value": 79000,
+      "status": "draft"
+    },
+    {
+      "designation": "线膨胀系数",
+      "type": "physical",
+      "property": "线膨胀系数",
+      "symbol": "α",
+      "value": 0.000012,
+      "status": "draft"
+    },
+    {
+      "designation": "质量密度",
+      "type": "physical",
+      "property": "质量密度",
+      "symbol": "ρ",
+      "value": 7850,
+      "status": "draft"
+    },
+    {
+      "designation": "泊松比",
+      "type": "physical",
+      "property": "泊松比",
+      "symbol": "ν",
+      "value": 0.3,
+      "status": "draft"
+    }
+  ]
+}

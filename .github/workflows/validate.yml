@@ -1,0 +1,47 @@
+name: validate-data
+
+on:
+  push:
+    paths:
+      - '**/*.json'
+      - 'schema/**'
+      - 'tools/**'
+      - 'tests/**'
+      - 'geography/**'
+      - '.github/workflows/validate.yml'
+  pull_request:
+    paths:
+      - '**/*.json'
+      - 'schema/**'
+      - 'tools/**'
+      - 'tests/**'
+      - 'geography/**'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: cd tools && npm install
+
+      - name: Validate all data
+        run: node tools/validate.js
+
+      - name: Run tests
+        run: node tests/run.js --quiet
+
+      - name: Verify geography index up-to-date
+        run: |
+          node tools/build-geography.js
+          if ! git diff --quiet -- geography/; then
+            echo "::error::geography/ 索引与原始数据不一致，请运行 node tools/build-geography.js 后提交"
+            git diff -- geography/
+            exit 1
+          fi

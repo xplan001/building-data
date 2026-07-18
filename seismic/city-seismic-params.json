@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "category": "seismic.city-params",
+    "standard": "GB 50011-2010(2016年版) + GB 18306-2015",
+    "standard_section": "附录A",
+    "table_reference": "附录A 全国主要城镇抗震设防烈度/设计基本地震加速度/设计地震分组",
+    "page": "P.215-260",
+    "unit": "综合",
+    "recurrence_period": "50年",
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "设防烈度、设计基本地震加速度与设计地震分组依据 GB 50011-2010(2016年版) 附录A；Tg 为II类场地特征周期，由设计地震分组确定；αmax 为多遇地震水平地震影响系数最大值，由设防烈度确定。当前为省会及直辖市代表样本，待逐城市核实后升级状态。仅供工程设计参考。"
+  },
+  "data": [
+    { "city_code": "110100", "city": "北京",    "province": "北京市",     "intensity": 8, "design_group": 2, "Tg": 0.40, "alpha_max": 0.16, "peak_acceleration": "0.20g", "status": "reviewed" },
+    { "city_code": "120100", "city": "天津",    "province": "天津市",     "intensity": 7, "design_group": 2, "Tg": 0.40, "alpha_max": 0.12, "peak_acceleration": "0.15g", "status": "draft" },
+    { "city_code": "130100", "city": "石家庄",  "province": "河北省",     "intensity": 7, "design_group": 2, "Tg": 0.40, "alpha_max": 0.12, "peak_acceleration": "0.15g", "status": "draft" },
+    { "city_code": "140100", "city": "太原",    "province": "山西省",     "intensity": 8, "design_group": 2, "Tg": 0.40, "alpha_max": 0.16, "peak_acceleration": "0.20g", "status": "draft" },
+    { "city_code": "210100", "city": "沈阳",    "province": "辽宁省",     "intensity": 7, "design_group": 1, "Tg": 0.35, "alpha_max": 0.08, "peak_acceleration": "0.10g", "status": "draft" },
+    { "city_code": "230100", "city": "哈尔滨",  "province": "黑龙江省",   "intensity": 6, "design_group": 1, "Tg": 0.35, "alpha_max": 0.04, "peak_acceleration": "0.05g", "status": "draft" },
+    { "city_code": "310100", "city": "上海",    "province": "上海市",     "intensity": 7, "design_group": 1, "Tg": 0.35, "alpha_max": 0.08, "peak_acceleration": "0.10g", "status": "reviewed" },
+    { "city_code": "320100", "city": "南京",    "province": "江苏省",     "intensity": 7, "design_group": 1, "Tg": 0.35, "alpha_max": 0.08, "peak_acceleration": "0.10g", "status": "draft" },
+    { "city_code": "330100", "city": "杭州",    "province": "浙江省",     "intensity": 6, "design_group": 1, "Tg": 0.35, "alpha_max": 0.04, "peak_acceleration": "0.05g", "status": "draft" },
+    { "city_code": "420100", "city": "武汉",    "province": "湖北省",     "intensity": 6, "design_group": 1, "Tg": 0.35, "alpha_max": 0.04, "peak_acceleration": "0.05g", "status": "draft" },
+    { "city_code": "430100", "city": "长沙",    "province": "湖南省",     "intensity": 6, "design_group": 1, "Tg": 0.35, "alpha_max": 0.04, "peak_acceleration": "0.05g", "status": "draft" },
+    { "city_code": "440100", "city": "广州",    "province": "广东省",     "intensity": 7, "design_group": 1, "Tg": 0.35, "alpha_max": 0.08, "peak_acceleration": "0.10g", "status": "reviewed" },
+    { "city_code": "500100", "city": "重庆",    "province": "重庆市",     "intensity": 6, "design_group": 1, "Tg": 0.35, "alpha_max": 0.04, "peak_acceleration": "0.05g", "status": "reviewed" },
+    { "city_code": "510100", "city": "成都",    "province": "四川省",     "intensity": 7, "design_group": 3, "Tg": 0.45, "alpha_max": 0.08, "peak_acceleration": "0.10g", "status": "draft" },
+    { "city_code": "520100", "city": "贵阳",    "province": "贵州省",     "intensity": 6, "design_group": 1, "Tg": 0.35, "alpha_max": 0.04, "peak_acceleration": "0.05g", "status": "draft" },
+    { "city_code": "530100", "city": "昆明",    "province": "云南省",     "intensity": 8, "design_group": 3, "Tg": 0.45, "alpha_max": 0.16, "peak_acceleration": "0.20g", "status": "reviewed" },
+    { "city_code": "540100", "city": "拉萨",    "province": "西藏自治区", "intensity": 8, "design_group": 3, "Tg": 0.45, "alpha_max": 0.16, "peak_acceleration": "0.20g", "status": "draft" },
+    { "city_code": "610100", "city": "西安",    "province": "陕西省",     "intensity": 8, "design_group": 2, "Tg": 0.40, "alpha_max": 0.16, "peak_acceleration": "0.20g", "status": "reviewed" },
+    { "city_code": "620100", "city": "兰州",    "province": "甘肃省",     "intensity": 8, "design_group": 3, "Tg": 0.45, "alpha_max": 0.16, "peak_acceleration": "0.20g", "status": "draft" },
+    { "city_code": "650100", "city": "乌鲁木齐","province": "新疆维吾尔自治区", "intensity": 8, "design_group": 2, "Tg": 0.40, "alpha_max": 0.16, "peak_acceleration": "0.20g", "status": "draft" }
+  ]
+}

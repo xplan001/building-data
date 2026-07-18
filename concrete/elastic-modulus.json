@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "category": "concrete.elastic-modulus",
+    "standard": "GB/T 50010-2010",
+    "standard_section": "4.1.5",
+    "table_reference": "表4.1.5",
+    "page": "P.156",
+    "unit": "×10⁴ N/mm²",
+    "recurrence_period": null,
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "混凝土弹性模量 Ec 按表4.1.5 取值。仅供工程设计参考。"
+  },
+  "data": [
+    { "grade": "C15", "Ec": 2.20, "status": "reviewed" },
+    { "grade": "C20", "Ec": 2.55, "status": "reviewed" },
+    { "grade": "C25", "Ec": 2.80, "status": "reviewed" },
+    { "grade": "C30", "Ec": 3.00, "status": "reviewed" },
+    { "grade": "C35", "Ec": 3.15, "status": "reviewed" },
+    { "grade": "C40", "Ec": 3.25, "status": "reviewed" },
+    { "grade": "C45", "Ec": 3.35, "status": "reviewed" },
+    { "grade": "C50", "Ec": 3.45, "status": "reviewed" },
+    { "grade": "C55", "Ec": 3.55, "status": "reviewed" },
+    { "grade": "C60", "Ec": 3.60, "status": "reviewed" },
+    { "grade": "C65", "Ec": 3.65, "status": "reviewed" },
+    { "grade": "C70", "Ec": 3.70, "status": "reviewed" },
+    { "grade": "C75", "Ec": 3.75, "status": "reviewed" },
+    { "grade": "C80", "Ec": 3.80, "status": "reviewed" }
+  ]
+}

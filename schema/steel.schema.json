@@ -1,0 +1,162 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "steel.schema.json",
+  "title": "钢材数据 schema",
+  "description": "适用于 steel/ 目录下所有数据文件（钢筋强度、型钢强度、物理性能、焊缝、螺栓等）",
+  "type": "object",
+  "required": ["meta", "data"],
+  "properties": {
+    "meta": {
+      "$ref": "common.schema.json#/definitions/meta"
+    },
+    "data": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["designation", "status"],
+        "properties": {
+          "designation": {
+            "type": "string",
+            "description": "牌号/标识符，如 HRB400、Q345、4.6级、E、对接焊缝等"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["rebar", "section", "wire", "weld", "bolt", "anchor", "physical", "other"],
+            "description": "钢材类型：rebar=钢筋 / section=型钢 / wire=钢丝 / weld=焊缝 / bolt=螺栓 / anchor=锚栓 / physical=物理常数"
+          },
+          "fyk": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "屈服强度标准值 (MPa)"
+          },
+          "fy": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "抗拉强度设计值 (MPa)"
+          },
+          "fy_prime": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "抗压强度设计值 f'y (MPa)"
+          },
+          "fst": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 3000,
+            "description": "极限抗拉强度标准值 (MPa)"
+          },
+          "Es": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 300000,
+            "description": "弹性模量 (MPa)"
+          },
+          "thickness_group": {
+            "type": "string",
+            "description": "厚度分组描述，如 ≤16 / 16<t≤40"
+          },
+          "t_max": {
+            "type": "number",
+            "minimum": 0,
+            "description": "厚度分组上限 (mm)"
+          },
+          "f": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "抗拉/抗压/抗弯强度设计值 f (MPa)"
+          },
+          "fv": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "抗剪强度设计值 fv (MPa)"
+          },
+          "fce": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "端面承压强度设计值 fce（刨平顶紧）(MPa)"
+          },
+          "weld_type": {
+            "type": "string",
+            "description": "焊缝类型：对接焊缝 / 角焊缝"
+          },
+          "weld_method": {
+            "type": "string",
+            "description": "焊接方法与质量等级，如 自动焊一级 / 自动焊三级"
+          },
+          "quality_grade": {
+            "type": "string",
+            "description": "焊缝质量等级"
+          },
+          "fw": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "对接焊缝强度设计值 fw (MPa)"
+          },
+          "ffw": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "角焊缝强度设计值 ffw (MPa)"
+          },
+          "bolt_grade": {
+            "type": "string",
+            "description": "螺栓性能等级，如 4.6 / 8.8 / 10.9"
+          },
+          "bolt_class": {
+            "type": "string",
+            "description": "螺栓类别：C级 / A级B级 / 承压型高强"
+          },
+          "fvb": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "螺栓抗剪强度设计值 fvb (MPa)"
+          },
+          "fcb": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "螺栓承压强度设计值 fcb (MPa)"
+          },
+          "fta": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "锚栓/螺栓抗拉强度设计值 fta (MPa)"
+          },
+          "ftb": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2000,
+            "description": "高强螺栓抗拉强度设计值 ftb (MPa)"
+          },
+          "property": {
+            "type": "string",
+            "description": "物理性能名称，如 弹性模量 / 剪切模量"
+          },
+          "value": {
+            "type": "number",
+            "minimum": 0,
+            "description": "物理性能数值"
+          },
+          "symbol": {
+            "type": "string",
+            "description": "物理量符号，如 E / G / α"
+          },
+          "status": {
+            "$ref": "common.schema.json#/definitions/status"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

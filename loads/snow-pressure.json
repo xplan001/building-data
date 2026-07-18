@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "category": "loads.snow-pressure",
+    "standard": "GB 50009-2012",
+    "standard_section": "E.5",
+    "table_reference": "附表E.5 全国各城市雪压",
+    "page": "P.186",
+    "unit": "kN/m²",
+    "recurrence_period": "50年",
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "基本雪压 s0 为50年重现期值，依据附表E.5。当前为全国省会及直辖市代表样本，待逐城市核实后升级状态。少雪地区（重庆、广州等）记为 0.00。仅供工程设计参考。"
+  },
+  "data": [
+    { "city_code": "110100", "city": "北京",   "province": "北京市",     "s0": 0.40, "status": "draft" },
+    { "city_code": "120100", "city": "天津",   "province": "天津市",     "s0": 0.40, "status": "draft" },
+    { "city_code": "130100", "city": "石家庄", "province": "河北省",     "s0": 0.30, "status": "draft" },
+    { "city_code": "140100", "city": "太原",   "province": "山西省",     "s0": 0.35, "status": "draft" },
+    { "city_code": "210100", "city": "沈阳",   "province": "辽宁省",     "s0": 0.50, "status": "draft" },
+    { "city_code": "230100", "city": "哈尔滨", "province": "黑龙江省",   "s0": 0.70, "status": "draft" },
+    { "city_code": "310100", "city": "上海",   "province": "上海市",     "s0": 0.20, "status": "draft" },
+    { "city_code": "320100", "city": "南京",   "province": "江苏省",     "s0": 0.65, "status": "draft" },
+    { "city_code": "330100", "city": "杭州",   "province": "浙江省",     "s0": 0.45, "status": "draft" },
+    { "city_code": "420100", "city": "武汉",   "province": "湖北省",     "s0": 0.50, "status": "draft" },
+    { "city_code": "430100", "city": "长沙",   "province": "湖南省",     "s0": 0.45, "status": "draft" },
+    { "city_code": "440100", "city": "广州",   "province": "广东省",     "s0": 0.00, "status": "draft" },
+    { "city_code": "500100", "city": "重庆",   "province": "重庆市",     "s0": 0.00, "status": "draft" },
+    { "city_code": "510100", "city": "成都",   "province": "四川省",     "s0": 0.10, "status": "draft" },
+    { "city_code": "520100", "city": "贵阳",   "province": "贵州省",     "s0": 0.20, "status": "draft" },
+    { "city_code": "530100", "city": "昆明",   "province": "云南省",     "s0": 0.30, "status": "draft" },
+    { "city_code": "540100", "city": "拉萨",   "province": "西藏自治区", "s0": 0.15, "status": "draft" },
+    { "city_code": "610100", "city": "西安",   "province": "陕西省",     "s0": 0.25, "status": "draft" },
+    { "city_code": "620100", "city": "兰州",   "province": "甘肃省",     "s0": 0.15, "status": "draft" },
+    { "city_code": "650100", "city": "乌鲁木齐","province": "新疆维吾尔自治区", "s0": 0.90, "status": "draft" }
+  ]
+}

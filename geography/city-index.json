@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "category": "geography.city-index",
+    "standard": "GB/T 2260",
+    "standard_section": "—",
+    "table_reference": "国标行政区划代码",
+    "page": null,
+    "unit": "—",
+    "recurrence_period": null,
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "由 build-geography.js 自动生成。汇总 loads/ 与 seismic/ 中的城市，标注各专项数据的有无。城市代码为 GB/T 2260 国标行政区划代码（6位）。"
+  },
+  "data": [
+    {
+      "city_code": "110100",
+      "city": "北京",
+      "province": "北京市",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "120100",
+      "city": "天津",
+      "province": "天津市",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "130100",
+      "city": "石家庄",
+      "province": "河北省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "140100",
+      "city": "太原",
+      "province": "山西省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "210100",
+      "city": "沈阳",
+      "province": "辽宁省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "230100",
+      "city": "哈尔滨",
+      "province": "黑龙江省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "310100",
+      "city": "上海",
+      "province": "上海市",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "320100",
+      "city": "南京",
+      "province": "江苏省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "330100",
+      "city": "杭州",
+      "province": "浙江省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "420100",
+      "city": "武汉",
+      "province": "湖北省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "430100",
+      "city": "长沙",
+      "province": "湖南省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "440100",
+      "city": "广州",
+      "province": "广东省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "500100",
+      "city": "重庆",
+      "province": "重庆市",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "510100",
+      "city": "成都",
+      "province": "四川省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "520100",
+      "city": "贵阳",
+      "province": "贵州省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "530100",
+      "city": "昆明",
+      "province": "云南省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "540100",
+      "city": "拉萨",
+      "province": "西藏自治区",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "610100",
+      "city": "西安",
+      "province": "陕西省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "620100",
+      "city": "兰州",
+      "province": "甘肃省",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    },
+    {
+      "city_code": "650100",
+      "city": "乌鲁木齐",
+      "province": "新疆维吾尔自治区",
+      "has_wind": true,
+      "has_snow": true,
+      "has_seismic": true
+    }
+  ]
+}

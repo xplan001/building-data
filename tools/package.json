@@ -1,0 +1,20 @@
+{
+  "name": "building-data-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "building-data 数据校验、查询、统计与地理索引工具",
+  "scripts": {
+    "validate": "node validate.js",
+    "validate:concrete": "node validate.js --only concrete",
+    "validate:steel": "node validate.js --only steel",
+    "validate:loads": "node validate.js --only loads",
+    "validate:seismic": "node validate.js --only seismic",
+    "query": "node query.js",
+    "stats": "node stats.js",
+    "geography": "node build-geography.js",
+    "test": "node ../tests/run.js"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1"
+  }
+}

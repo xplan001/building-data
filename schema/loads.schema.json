@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "loads.schema.json",
+  "title": "荷载数据 schema",
+  "description": "适用于 loads/ 目录下数据文件（基本风压、基本雪压、活载等，按城市索引）",
+  "type": "object",
+  "required": ["meta", "data"],
+  "properties": {
+    "meta": {
+      "$ref": "common.schema.json#/definitions/meta"
+    },
+    "data": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["city_code", "city", "province", "status"],
+        "properties": {
+          "city_code": {
+            "type": "string",
+            "pattern": "^\\d{6}$",
+            "description": "国标行政区划代码（6位）"
+          },
+          "city": {
+            "type": "string",
+            "description": "城市名称"
+          },
+          "province": {
+            "type": "string",
+            "description": "省/直辖市/自治区"
+          },
+          "w0": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2,
+            "description": "基本风压 (kN/m²)"
+          },
+          "w0_10yr": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2,
+            "description": "10年重现期风压 (kN/m²)"
+          },
+          "w0_100yr": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2,
+            "description": "100年重现期风压 (kN/m²)"
+          },
+          "s0": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2,
+            "description": "基本雪压 (kN/m²)"
+          },
+          "status": {
+            "$ref": "common.schema.json#/definitions/status"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

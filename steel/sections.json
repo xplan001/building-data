@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "category": "steel.sections",
+    "standard": "GB 50017-2017",
+    "standard_section": "4.4.1",
+    "table_reference": "表4.4.1",
+    "page": null,
+    "unit": "MPa",
+    "recurrence_period": null,
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "钢材的强度设计值（N/mm²），按牌号及厚度分组。数据来源于 GB 50017-2017 表4.4.1，仅供工程设计参考。"
+  },
+  "data": [
+    { "designation": "Q235", "type": "section", "thickness_group": "≤16",   "t_max": 16,  "fyk": 235, "f": 215, "fv": 125, "fce": 320, "status": "draft" },
+    { "designation": "Q235", "type": "section", "thickness_group": ">16,≤40",  "t_max": 40,  "fyk": 235, "f": 205, "fv": 120, "fce": 320, "status": "draft" },
+    { "designation": "Q235", "type": "section", "thickness_group": ">40,≤100", "t_max": 100, "fyk": 235, "f": 200, "fv": 115, "fce": 320, "status": "draft" },
+    { "designation": "Q345", "type": "section", "thickness_group": "≤16",   "t_max": 16,  "fyk": 345, "f": 305, "fv": 175, "fce": 400, "status": "draft" },
+    { "designation": "Q345", "type": "section", "thickness_group": ">16,≤40",  "t_max": 40,  "fyk": 345, "f": 295, "fv": 170, "fce": 400, "status": "draft" },
+    { "designation": "Q345", "type": "section", "thickness_group": ">40,≤63",  "t_max": 63,  "fyk": 345, "f": 290, "fv": 165, "fce": 400, "status": "draft" },
+    { "designation": "Q345", "type": "section", "thickness_group": ">63,≤80",  "t_max": 80,  "fyk": 345, "f": 250, "fv": 145, "fce": 400, "status": "draft" },
+    { "designation": "Q345", "type": "section", "thickness_group": ">80,≤100", "t_max": 100, "fyk": 345, "f": 245, "fv": 140, "fce": 400, "status": "draft" },
+    { "designation": "Q390", "type": "section", "thickness_group": "≤16",   "t_max": 16,  "fyk": 390, "f": 345, "fv": 200, "fce": 415, "status": "draft" },
+    { "designation": "Q390", "type": "section", "thickness_group": ">16,≤40",  "t_max": 40,  "fyk": 390, "f": 330, "fv": 190, "fce": 415, "status": "draft" },
+    { "designation": "Q390", "type": "section", "thickness_group": ">40,≤63",  "t_max": 63,  "fyk": 390, "f": 310, "fv": 180, "fce": 415, "status": "draft" },
+    { "designation": "Q390", "type": "section", "thickness_group": ">63,≤100", "t_max": 100, "fyk": 390, "f": 295, "fv": 170, "fce": 415, "status": "draft" },
+    { "designation": "Q420", "type": "section", "thickness_group": "≤16",   "t_max": 16,  "fyk": 420, "f": 375, "fv": 215, "fce": 440, "status": "draft" },
+    { "designation": "Q420", "type": "section", "thickness_group": ">16,≤40",  "t_max": 40,  "fyk": 420, "f": 355, "fv": 205, "fce": 440, "status": "draft" },
+    { "designation": "Q420", "type": "section", "thickness_group": ">40,≤63",  "t_max": 63,  "fyk": 420, "f": 320, "fv": 185, "fce": 440, "status": "draft" },
+    { "designation": "Q420", "type": "section", "thickness_group": ">63,≤100", "t_max": 100, "fyk": 420, "f": 305, "fv": 175, "fce": 440, "status": "draft" },
+    { "designation": "Q460", "type": "section", "thickness_group": "≤16",   "t_max": 16,  "fyk": 460, "f": 410, "fv": 235, "fce": 470, "status": "draft" },
+    { "designation": "Q460", "type": "section", "thickness_group": ">16,≤40",  "t_max": 40,  "fyk": 460, "f": 390, "fv": 225, "fce": 470, "status": "draft" },
+    { "designation": "Q460", "type": "section", "thickness_group": ">40,≤63",  "t_max": 63,  "fyk": 460, "f": 355, "fv": 205, "fce": 470, "status": "draft" },
+    { "designation": "Q460", "type": "section", "thickness_group": ">63,≤100", "t_max": 100, "fyk": 460, "f": 340, "fv": 195, "fce": 470, "status": "draft" }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "category": "steel.rebar",
+    "standard": "GB 50010-2010",
+    "standard_section": "4.2.2-4.2.3",
+    "table_reference": "表4.2.2-1 / 表4.2.3-1",
+    "page": "P.158-159",
+    "unit": "MPa",
+    "recurrence_period": null,
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "普通钢筋屈服强度标准值 fyk 见表4.2.2-1，抗拉/抗压强度设计值 fy/f'y 见表4.2.3-1。仅供工程设计参考。"
+  },
+  "data": [
+    {
+      "designation": "HPB300",
+      "type": "rebar",
+      "fyk": 300,
+      "fst": 420,
+      "fy": 270,
+      "fy_prime": 270,
+      "Es": 210000,
+      "status": "reviewed"
+    },
+    {
+      "designation": "HRB335",
+      "type": "rebar",
+      "fyk": 335,
+      "fst": 455,
+      "fy": 300,
+      "fy_prime": 300,
+      "Es": 200000,
+      "status": "reviewed"
+    },
+    {
+      "designation": "HRB400",
+      "type": "rebar",
+      "fyk": 400,
+      "fst": 540,
+      "fy": 360,
+      "fy_prime": 360,
+      "Es": 200000,
+      "status": "reviewed"
+    },
+    {
+      "designation": "HRB500",
+      "type": "rebar",
+      "fyk": 500,
+      "fst": 630,
+      "fy": 435,
+      "fy_prime": 410,
+      "Es": 200000,
+      "status": "reviewed"
+    },
+    {
+      "designation": "HRBF400",
+      "type": "rebar",
+      "fyk": 400,
+      "fst": 540,
+      "fy": 360,
+      "fy_prime": 360,
+      "Es": 200000,
+      "status": "draft"
+    },
+    {
+      "designation": "HRBF500",
+      "type": "rebar",
+      "fyk": 500,
+      "fst": 630,
+      "fy": 435,
+      "fy_prime": 410,
+      "Es": 200000,
+      "status": "draft"
+    }
+  ]
+}

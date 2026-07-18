@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "category": "steel.bolts",
+    "standard": "GB 50017-2017",
+    "standard_section": "4.4.6",
+    "table_reference": "表4.4.6",
+    "page": null,
+    "unit": "MPa",
+    "recurrence_period": null,
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "螺栓连接的强度设计值（N/mm²）。含C级普通螺栓、A级B级普通螺栓、锚栓、承压型高强度螺栓。螺栓连接的承压强度 fcb 与构件钢材牌号相关，表中仅列基准值。数据来源于 GB 50017-2017 表4.4.6，仅供工程设计参考。"
+  },
+  "data": [
+    { "designation": "C级普通螺栓4.6级", "type": "bolt", "bolt_class": "C级", "bolt_grade": "4.6", "fvb": 140, "fcb": 305, "status": "draft" },
+    { "designation": "C级普通螺栓4.8级", "type": "bolt", "bolt_class": "C级", "bolt_grade": "4.8", "fvb": 140, "fcb": 305, "status": "draft" },
+    { "designation": "A/B级普通螺栓5.6级", "type": "bolt", "bolt_class": "A级/B级", "bolt_grade": "5.6", "fvb": 190, "fcb": 405, "status": "draft" },
+    { "designation": "A/B级普通螺栓8.8级", "type": "bolt", "bolt_class": "A级/B级", "bolt_grade": "8.8", "fvb": 320, "fcb": 510, "status": "draft" },
+    { "designation": "锚栓Q235", "type": "anchor", "bolt_class": "锚栓", "bolt_grade": "Q235", "fta": 140, "status": "draft" },
+    { "designation": "锚栓Q345", "type": "anchor", "bolt_class": "锚栓", "bolt_grade": "Q345", "fta": 180, "status": "draft" },
+    { "designation": "承压型高强螺栓8.8级", "type": "bolt", "bolt_class": "承压型高强", "bolt_grade": "8.8", "fvb": 250, "fcb": 470, "ftb": 400, "status": "draft" },
+    { "designation": "承压型高强螺栓10.9级", "type": "bolt", "bolt_class": "承压型高强", "bolt_grade": "10.9", "fvb": 310, "fcb": 590, "ftb": 500, "status": "draft" }
+  ]
+}

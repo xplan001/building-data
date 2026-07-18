@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "category": "steel.weld",
+    "standard": "GB 50017-2017",
+    "standard_section": "4.4.5",
+    "table_reference": "表4.4.5",
+    "page": null,
+    "unit": "MPa",
+    "recurrence_period": null,
+    "updated": "2026-07-18",
+    "schema_version": "1.0.0",
+    "source_note": "焊缝的强度设计值（N/mm²）。对接焊缝按钢材牌号及焊缝质量等级分级；角焊缝按钢材牌号取值。一二级对接焊缝抗拉与母材等强，三级对接焊缝强度降低。数据来源于 GB 50017-2017 表4.4.5，仅供工程设计参考。"
+  },
+  "data": [
+    { "designation": "对接焊缝Q235一二", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "一级/二级", "fw": 215, "fv": 125, "status": "draft" },
+    { "designation": "对接焊缝Q235三级", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "三级", "fw": 185, "fv": 105, "status": "draft" },
+    { "designation": "对接焊缝Q345一二", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "一级/二级", "fw": 305, "fv": 175, "status": "draft" },
+    { "designation": "对接焊缝Q345三级", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "三级", "fw": 260, "fv": 150, "status": "draft" },
+    { "designation": "对接焊缝Q390一二", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "一级/二级", "fw": 345, "fv": 200, "status": "draft" },
+    { "designation": "对接焊缝Q390三级", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "三级", "fw": 295, "fv": 170, "status": "draft" },
+    { "designation": "对接焊缝Q420一二", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "一级/二级", "fw": 375, "fv": 215, "status": "draft" },
+    { "designation": "对接焊缝Q420三级", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "三级", "fw": 320, "fv": 185, "status": "draft" },
+    { "designation": "对接焊缝Q460一二", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "一级/二级", "fw": 410, "fv": 235, "status": "draft" },
+    { "designation": "对接焊缝Q460三级", "type": "weld", "weld_type": "对接焊缝", "weld_method": "自动焊/半自动焊/焊条电弧焊", "quality_grade": "三级", "fw": 355, "fv": 205, "status": "draft" },
+    { "designation": "角焊缝Q235", "type": "weld", "weld_type": "角焊缝", "ffw": 160, "status": "draft" },
+    { "designation": "角焊缝Q345", "type": "weld", "weld_type": "角焊缝", "ffw": 200, "status": "draft" },
+    { "designation": "角焊缝Q390", "type": "weld", "weld_type": "角焊缝", "ffw": 220, "status": "draft" },
+    { "designation": "角焊缝Q420", "type": "weld", "weld_type": "角焊缝", "ffw": 220, "status": "draft" },
+    { "designation": "角焊缝Q460", "type": "weld", "weld_type": "角焊缝", "ffw": 220, "status": "draft" }
+  ]
+}

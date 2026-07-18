@@ -1,0 +1,48 @@
+# 依赖
+node_modules/
+tools/node_modules/
+__pycache__/
+*.pyc
+.pip/
+venv/
+.venv/
+
+# 构建产物
+dist/
+build/
+*.log
+*.tmp
+*.bak
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 操作系统
+desktop.ini
+ehthumbs.db
+
+# WorkBuddy 工作区数据（本地缓存与记忆，不应上传）
+.workbuddy/
+
+# 环境变量与密钥
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa*
+secrets.json
+
+# Git
+*.orig
+*.rej
+
+# 临时文件
+.cache/
+tmp/
